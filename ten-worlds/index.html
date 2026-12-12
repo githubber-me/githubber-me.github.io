@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101313">
+<meta name="robots" content="noindex, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Ten Worlds · Films by Anthahkarana</title>
+<link rel="icon" href="emblem.svg" type="image/svg+xml">
+<link rel="stylesheet" href="screen.css">
+<script src="watch.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path d="M5.8 4.25c0-1.55 1-2.1 2.4-1.33l13 7.74c1.05.65 1.05 2.03 0 2.68l-13 7.74c-1.4.77-2.4.22-2.4-1.33z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M4.5 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="chapters" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/></symbol>
+<symbol id="wide" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m6 12 3-3m-3 3 3 3m9-3-3-3m3 3-3 3"/></symbol>
+<symbol id="split" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M15 5v14"/></symbol>
+</svg>
+<header>
+ <div class="wrap top">
+  <div class="brand"><img src="emblem.svg" width="42" height="42" alt="">Ten Worlds</div>
+  <span class="maker">Films by Anthahkarana</span>
+  <div class="options">
+   <button type="button" id="auto" role="switch" aria-checked="true">Autoplay next<span class="toggle"></span></button>
+   <button type="button" id="mode" aria-label="Theater mode" aria-pressed="false" title="Theater mode"><svg><use href="#wide"/></svg></button>
+  </div>
+ </div>
+</header>
+<main class="wrap" hidden>
+ <section class="view" aria-labelledby="title">
+  <div class="stage">
+   <video playsinline preload="none" id="movie"></video>
+   <button class="play" aria-label="Play film"><span><svg><use href="#play"/></svg></span></button>
+   <div class="error" role="status" hidden>Couldn’t load this film. <button id="retry">Try again</button></div>
+  </div>
+  <div class="detail">
+   <div class="meta"><span id="position"></span><i></i><span id="language"></span><i></i><span id="duration"></span></div>
+   <h1 id="title"></h1>
+   <p id="gloss" hidden></p>
+   <p id="summary"></p>
+   <div class="transport">
+    <button class="jump" aria-expanded="false" aria-controls="tray" type="button">
+     <svg><use href="#chapters"/></svg><span>Chapters</span><svg class="arrow"><use href="#down"/></svg>
+    </button>
+    <div class="steps">
+     <button type="button" class="back" aria-label="Previous film"><svg><use href="#next"/></svg></button>
+     <button type="button" class="forward" aria-label="Next film">Next film <svg><use href="#next"/></svg></button>
+    </div>
+   </div>
+   <div id="tray" hidden></div>
+  </div>
+ </section>
+ <aside aria-labelledby="heading">
+  <div class="heading"><h2 id="heading">Film collection</h2><span id="total">10 films</span></div>
+  <div class="filters" role="group" aria-label="Language">
+   <button data-lang="all" aria-pressed="true">All</button><button data-lang="en" aria-pressed="false">English</button><button data-lang="kn" lang="kn" aria-label="Kannada" aria-pressed="false">ಕನ್ನಡ</button>
+  </div>
+  <nav id="films" aria-label="Film list"></nav>
+ </aside>
+</main>
+<div id="status" class="wrap" role="status">Loading the films…</div>
+<noscript>Enable JavaScript to use the film player.</noscript>
+<footer class="wrap"><span>Ten Worlds &nbsp; / &nbsp; Anthahkarana</span><span>Review cuts with temporary narration</span></footer>
+</body>
+</html>
