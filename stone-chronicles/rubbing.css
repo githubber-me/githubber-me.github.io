@@ -1,0 +1,24 @@
+.rubbing-workshop{color:#42382a;line-height:1.5}
+.rubbing-instructions,.rubbing-keyboard{font-size:13px;margin:7px 0 12px}
+.rubbing-frame{box-sizing:border-box;position:relative;width:min(100%,450px);margin:8px auto 12px;padding:5px;background:#977851;border:1px solid #715a3e;box-shadow:2px 3px 0 #725c4447;transform:rotate(-.35deg)}
+.rubbing-frame::before,.rubbing-frame::after{position:absolute;content:"";z-index:1;width:42px;height:10px;top:0;left:5px;pointer-events:none;background:repeating-linear-gradient(90deg,#d7bd80b5 0 1px,#e4ce8fcc 2px 4px);transform:rotate(-14deg)}
+.rubbing-frame::after{top:auto;left:auto;bottom:0;right:4px;transform:rotate(-12deg)}
+.rubbing-sheet{display:block;width:100%;height:auto;touch-action:none;user-select:none;cursor:crosshair;outline-offset:2px}
+.rubbing-sheet:focus-visible,.rubbing-strip:focus-visible{outline:3px solid #32746c}
+.rubbing-tools{display:flex;align-items:center;gap:18px}
+.rubbing-status{display:grid;align-items:baseline;flex:1;grid-template-columns:1fr auto;column-gap:8px}
+.rubbing-caption,.rubbing-percent,.rubbing-strip{font:700 13px/1.5 'Noto Sans Kannada',sans-serif}
+.rubbing-percent{font-variant-numeric:tabular-nums}
+.rubbing-meter{grid-column:1/-1;width:100%;height:7px;appearance:none;border:0;background:#d6c09a;border-radius:0;accent-color:#38685c}
+.rubbing-meter::-webkit-progress-bar{background:#d6c09a}
+.rubbing-meter::-webkit-progress-value{background:#38685c}
+.rubbing-meter::-moz-progress-bar{background:#38685c}
+.rubbing-strip{box-sizing:border-box;min-height:40px;padding:6px 12px;color:#f9edd2;border:1px solid #2b4037;background:#3e6150;cursor:pointer;box-shadow:2px 2px 0 #a19372}
+.rubbing-strip:active:enabled{transform:translate(1px,1px);box-shadow:none}
+.rubbing-strip:disabled{opacity:.6;cursor:default}
+.rubbing-keyboard{color:#5d513e;font-size:12px;margin:8px 0 0}
+.rubbing-announcement{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.rubbing-complete .rubbing-frame{animation:rubbing-impress .35s ease-out}
+@keyframes rubbing-impress{40%{transform:rotate(.35deg) scale(.986)}}
+@media(prefers-reduced-motion:reduce){.rubbing-complete .rubbing-frame{animation:none}}
+@media(orientation:landscape) and (max-height:550px){.rubbing-frame{width:min(100%,420px,76dvh);margin:4px auto 7px}.rubbing-instructions{margin:4px 0;font-size:12px}.rubbing-keyboard{font-size:11px;margin:4px 0}.rubbing-strip{min-height:34px}.rubbing-tools{gap:10px}}

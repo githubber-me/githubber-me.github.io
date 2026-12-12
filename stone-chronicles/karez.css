@@ -1,0 +1,54 @@
+.kz-lab{--kz-ink:#37372d;--kz-muted:#665843;--kz-rule:#b6a180;--kz-teal:#315d58;--kz-parchment:#f8ecd1;color:var(--kz-ink);font-family:var(--body,system-ui,sans-serif);line-height:1.55}
+.kz-lab *{box-sizing:border-box}
+.kz-sr{position:absolute;width:1px;height:1px;overflow:hidden;white-space:nowrap;clip-path:inset(50%)}
+.kz-intro{font-size:13px;margin:3px 0 9px;line-height:1.55}
+.kz-cross-section{margin:0;min-width:0;align-self:center;background:#ead9b8;border:1px solid #968263;box-shadow:1px 2px #c3ac85}
+.kz-cross-section svg{display:block;width:100%;height:auto;font-family:"Noto Sans Kannada",system-ui,sans-serif}
+.kz-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px 9px;margin-top:7px}
+.kz-axis-title{display:flex;align-items:baseline;gap:8px;justify-content:space-between;grid-column:1/-1;color:var(--kz-muted)}
+.kz-axis-title strong{font-size:13px}
+.kz-axis-title small{font-size:11px}
+.kz-shaft{display:grid;grid-template-columns:44px minmax(18px,1fr) 44px;justify-items:stretch;align-items:center;border-block:1px solid var(--kz-rule);padding:3px 4px 4px;background:#eadbbd}
+.kz-shaft-name{font-size:12px;font-weight:700;grid-column:1/-1;color:#504631}
+.kz-reading{display:inline-grid;place-items:center;text-align:center;font-size:18px;font-weight:750;color:var(--kz-teal);line-height:1.4}
+.kz-lab button,.kz-profile summary,.kz-source{min-width:44px;min-height:44px}
+.kz-lab button{border:1px solid #9c8667;border-radius:2px;cursor:pointer;color:var(--kz-ink);background:#f6e9cc;padding:4px 9px;font-family:inherit;font-size:13px;font-weight:650;line-height:1.4}
+.kz-lab button:disabled{opacity:.45;cursor:default}
+.kz-lab :is(button,summary,a):focus-visible{outline:3px solid #246e8a;outline-offset:2px}
+.kz-lab .kz-adjust{padding:0;background:#fbefd1;color:#4d4737;font:700 19px/1 system-ui,sans-serif;box-shadow:0 1px #b99d78}
+.kz-result{margin-top:7px;display:flex;gap:8px;align-items:center}
+.kz-result[data-state=ready]{display:none}
+.kz-result p{margin:0;font-size:13px;line-height:1.55}
+.kz-result[data-state=blocked],.kz-result[data-state=flowing]{padding:4px 8px;border-left:3px solid #aa633e;background:#eddabc;color:#654128}
+.kz-result[data-state=flowing]{border-color:#517f69;background:#dce1c8;color:#304c3c}
+.kz-badge{display:inline-grid;place-items:center;flex:0 0 32px}
+.kz-badge svg{width:31px;height:31px}
+.kz-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px}
+.kz-lab .kz-back,.kz-lab .kz-reset{background:transparent}
+.kz-lab .kz-test{margin-left:auto;background:var(--kz-teal);border-color:#324c42;color:#fdf0d5;box-shadow:1px 2px #a9916c}
+.kz-seal{font-size:11px;font-weight:700;color:#3a5e46}
+.kz-profile{border-top:1px solid var(--kz-rule);margin-top:6px;font-size:12px}
+.kz-profile summary{font-weight:650;cursor:pointer;align-content:center;padding:10px 0;color:var(--kz-muted)}
+.kz-profile-list{padding-left:22px;margin:1px 0 3px}
+.kz-keys{margin:4px 0;color:var(--kz-muted)}
+.kz-source{display:inline-flex;align-items:center;color:#71452d;text-underline-offset:2px}
+@keyframes kz-flow{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:no-preference){
+ .kz-water{stroke-dasharray:1;animation:kz-flow .2s linear both;animation-delay:calc(var(--kz-step)*.2s)}
+}
+@media(max-width:470px) and (orientation:portrait){
+ .kz-controls{grid-template-columns:1fr;gap:4px}
+ .kz-shaft{grid-template-columns:minmax(66px,1fr) 44px 32px 44px}
+ .kz-shaft-name{grid-column:auto}
+}
+@media(orientation:landscape) and (max-height:550px){
+ .kz-intro{font-size:12px;margin:2px 0 5px}
+ .kz-assembly{display:grid;grid-template-columns:minmax(180px,1.6fr) minmax(172px,.85fr);gap:8px;align-items:center}
+ .kz-controls{display:flex;flex-direction:column;gap:3px;margin:0}
+ .kz-axis-title{align-items:center;line-height:1.25}
+ .kz-axis-title strong,.kz-axis-title small{font-size:10px}
+ .kz-shaft{grid-template-columns:minmax(44px,1fr) 44px 20px 44px;padding:0 3px}
+ .kz-shaft-name{grid-column:auto;font-size:11px}
+ .kz-reading{font-size:15px}
+ .kz-actions,.kz-result,.kz-profile{margin-top:4px}
+}

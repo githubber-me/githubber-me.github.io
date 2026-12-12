@@ -1,0 +1,23 @@
+#panel.atlas-panel{width:min(850px,96vw)}
+.atlas-spread{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:12px;align-items:center}
+.atlas-paper-map{width:100%;min-width:0;position:relative}
+.atlas-place{min-width:0;align-self:stretch;display:flex;flex-direction:column;padding:7px 7px 12px;background:#faf0d8;border:1px solid #b69e76;box-shadow:2px 3px #c8b18b}
+.atlas-scene{width:100%;height:clamp(70px,9vw,115px);object-fit:cover;display:block;image-rendering:pixelated}
+.atlas-description{padding:12px 10px 0}
+.atlas-site-name{font-size:24px;line-height:1.4;margin:0}
+.atlas-dynasty{font-size:13px;color:#574733}
+.atlas-date{font-weight:750;color:#753c25;font-size:15px;margin:12px 0 2px}
+.atlas-event{font-size:14px;line-height:1.65;margin:0 0 8px}
+.atlas-sources{display:flex;flex-wrap:wrap;gap:2px 10px}
+.atlas-source{font-size:11px;color:#704029;text-underline-offset:2px}
+.atlas-travel{align-self:flex-start;padding:6px 0 2px;margin:6px 10px 0;font-size:13px;font-weight:700;color:#694020}
+.atlas-foot{border-top:1px solid #bfae8d;display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:15px;padding-top:13px}
+.atlas-foot .primary{box-shadow:2px 2px #bba17b}
+.atlas-seal{color:#425c44;font-size:13px;font-weight:700}
+.atlas-journal-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:2px 0 8px}
+.atlas-journal-row .journal-count,.atlas-journal-row .journal-quiz{margin:0}
+.atlas-journal-row .journal-quiz{flex-shrink:0}
+@media(max-width:590px){.atlas-spread{gap:12px;grid-template-columns:1fr}.atlas-paper-map{max-width:310px;margin:0 auto}.atlas-place{display:grid;grid-template-columns:32% 1fr;column-gap:8px;align-items:center}.atlas-scene{grid-row:1/3;height:100%;min-height:112px}.atlas-description{padding:2px 0}.atlas-travel{grid-column:2;margin:0}.atlas-journal-row{align-items:flex-start}.atlas-site-name{font-size:20px}.atlas-date{margin-top:5px}}
+@media(orientation:landscape) and (max-height:540px){#panel.atlas-panel{width:min(840px,97vw)}.atlas-spread{display:grid;grid-template-columns:minmax(180px, .85fr) minmax(220px,1.15fr);gap:14px;margin-top:4px}.atlas-paper-map{max-width:260px;margin:auto}.atlas-place{align-self:center;display:block;padding:7px 10px;position:relative}.atlas-scene{display:none}.atlas-description{padding:0}.atlas-site-name{font-size:19px}.atlas-dynasty,.atlas-event{font-size:12px}.atlas-date{margin:5px 0 2px;font-size:13px}.atlas-travel{margin:4px 0 0;padding:2px 0}.atlas-foot{margin-top:5px;padding-top:5px}.atlas-foot .primary{min-height:32px;padding:3px 10px}}
+.atlas-source::after,.journal-source::after{content:"";display:inline-block;width:9px;height:9px;margin-inline-start:4px;background:currentColor;clip-path:polygon(20% 0,100% 0,100% 80%,77% 80%,77% 40%,17% 100%,0 83%,60% 23%,20% 23%);vertical-align:baseline}
+.atlas-seal svg{width:14px;height:14px;margin-inline-end:2px}

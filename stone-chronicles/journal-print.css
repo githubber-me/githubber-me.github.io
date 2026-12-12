@@ -1,0 +1,131 @@
+.jp-publication {
+  --jp-ink: #352a23;
+  --jp-earth: #805538;
+  --jp-rule: #b8a284;
+  color: var(--jp-ink);
+  font: 400 14px/1.65 var(--body, system-ui, sans-serif);
+  text-align: start;
+  color-scheme: light;
+}
+.jp-publication *, .jp-publication *::before { box-sizing: border-box; }
+.jp-hardcopy { display: none; }
+.jp-sheet {
+  background: #faf2dd;
+  border: 1px solid #bea98b;
+  padding: clamp(14px,4vw,28px);
+  margin: 16px 0;
+  box-shadow: 3px 4px #241c1630;
+}
+.jp-masthead {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 7px;
+  border-top: 3px double var(--jp-earth); border-bottom: 1px solid var(--jp-rule);
+  padding: 8px 0; color: var(--jp-earth);
+}
+.jp-series { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; }
+.jp-title { font-weight: 750; }
+.jp-kind, .jp-folio { font-size: .78em; }
+.jp-folio { flex-shrink: 0; }
+.jp-chapter-head { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 20px 0; }
+.jp-publication .jp-chapter-title {
+  color: var(--jp-ink); font: 800 clamp(25px,6vw,41px)/1.45 var(--body, system-ui, sans-serif); margin: 0;
+}
+.jp-publication[lang=en] .jp-chapter-title { font-family: Georgia, "Noto Sans Kannada", serif; }
+.jp-publication .jp-period { margin: 2px 0 0; color: var(--jp-earth); font-size: .85em; }
+.jp-seal { display: flex; align-items: center; gap: 6px; margin-top: 4px; color: #65482f; font-size: .78em; font-weight: 650; }
+.jp-seal svg { display: block; width: 32px; height: 32px; }
+.jp-landscape {
+  display: block; width: 27%; max-width: 125px; height: auto; aspect-ratio: 1.8; object-fit: cover;
+  image-rendering: pixelated; background: #ede2c9; border: 3px solid #f8f1dd; outline: 1px solid #b39d83;
+}
+.jp-notes { list-style: none; padding: 0; margin: 0; }
+.jp-note {
+  display: grid; grid-template-columns: minmax(58px,20%) minmax(0,1fr); align-items: start;
+  gap: 12px; padding: 13px 0; border-top: 1px solid var(--jp-rule);
+}
+.jp-figure { margin: 0; background: #f3e7cc; border: 1px solid #d8c5a3; }
+.jp-figure svg, .jp-figure .jp-impression { display: block; width: 100%; height: auto; }
+.jp-publication .jp-note-title, .jp-publication .jp-sources h4 {
+  margin: 0; color: var(--jp-ink); font: 700 1.1em/1.55 var(--body, system-ui, sans-serif);
+}
+.jp-publication .jp-prose { color: var(--jp-ink); font: inherit; margin: 3px 0 0; overflow-wrap: anywhere; }
+.jp-rubbing {
+  display: inline-flex; align-items: center; gap: .4em; margin-top: 6px; padding: .08em .5em;
+  border: 1px solid #82937c; color: #425b49; font-size: .75em; line-height: 1.75; font-weight: 650;
+}
+.jp-rubbing:before {
+  content: ""; width: .86em; height: .66em;
+  border-top: 2px solid currentColor; border-bottom: 1px solid currentColor; transform: skewY(-13deg);
+}
+.jp-karez {
+  display: flex; align-items: center; gap: 12px; margin: 2px 0 5px; padding: 8px 0;
+  border-top: 1px solid var(--jp-rule); break-inside: avoid;
+}
+.jp-karez > svg { display: block; width: 48px; height: auto; flex: none; }
+.jp-publication .jp-karez .jp-note-title { font-size: .93em; }
+.jp-publication .jp-karez .jp-prose { font-size: .88em; }
+.jp-sources { padding-top: 12px; margin-top: 8px; border-top: 3px double var(--jp-earth); }
+.jp-publication .jp-sources h4 { color: var(--jp-earth); font-size: .86em; }
+.jp-citation { margin-top: 5px; font: 500 .78em/1.48 var(--body, system-ui, sans-serif); }
+.jp-citation a { color: var(--jp-ink); text-underline-offset: 2px; }
+.jp-url { display: block; color: #625650; font-size: .94em; overflow-wrap: anywhere; }
+.jp-empty { margin: 12px 0; padding: 12px; border-left: 3px solid #a77948; color: #342820; background: #f4e6c8; }
+
+
+.jp-publication .jp-glossary-title {
+  color: var(--jp-ink); font: 800 clamp(22px,6vw,34px)/1.5 var(--body, system-ui, sans-serif);
+  margin: 15px 0 7px;
+}
+.jp-publication[lang=en] .jp-glossary-title { font-family: Georgia, "Noto Sans Kannada", serif; }
+.jp-word-group { margin: 12px 0 0; padding: 8px 0 0; border-top: 1px solid var(--jp-rule); }
+.jp-publication .jp-word-place { margin: 0 0 5px; font: 700 .9em/1.45 var(--body, sans-serif); color: var(--jp-earth); }
+.jp-word-list { margin: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.jp-word-item { min-width: 0; }
+.jp-word-illustrated { position: relative; padding-left: 41px; }
+.jp-word-art {
+  position: absolute; left: 0; top: .35em; width: 36px; padding: 1px;
+  background: #f3e7cc; border: 1px solid #dac6a7;
+}
+.jp-word-art svg { display: block; width: 100%; height: auto; }
+.jp-word-term { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 7px; }
+.jp-spelling { color: var(--jp-ink); font: 730 1.28em/1.6 var(--body, sans-serif); }
+.jp-roman { color: var(--jp-earth); font-size: .85em; }
+.jp-defs { margin: 2px 0 0; font-size: .87em; line-height: 1.48; }
+.jp-defs span { display: block; }
+.jp-gloss-kn { margin-top: 3px; color: #67594c; }
+@media screen and (max-width: 450px) {
+  .jp-word-list { grid-template-columns: minmax(0,1fr); gap: 9px; }
+}
+
+@page stone-journal { margin: 15mm; }
+@media print {
+  html:has(body > .jp-hardcopy), body:has(> .jp-hardcopy) {
+    display: block !important; margin: 0 !important; padding: 0 !important; width: auto !important;
+    min-height: 0 !important; height: auto !important; overflow: visible !important;
+    background: white !important; color-scheme: light !important; scroll-behavior: auto !important;
+  }
+  body:has(> .jp-hardcopy) > :not(.jp-hardcopy) { display: none !important; }
+  body:has(> .jp-hardcopy) dialog::backdrop { display: none !important; background: transparent !important; }
+  body > .jp-hardcopy {
+    display: block !important; page: stone-journal; font-size: 11pt; line-height: 1.62; color: #231d19;
+    print-color-adjust: exact; -webkit-print-color-adjust: exact;
+  }
+  .jp-hardcopy .jp-sheet {
+    background: white; box-shadow: none; border: 0; padding: 0; margin: 0;
+  }
+  .jp-hardcopy .jp-sheet + .jp-sheet { break-before: page; }
+  .jp-hardcopy .jp-masthead { padding: 2.5mm 0; }
+  .jp-hardcopy .jp-chapter-head { padding: 6mm 0; break-inside: avoid; break-after: avoid; }
+  .jp-hardcopy .jp-chapter-title { font-size: 28pt; }
+  .jp-hardcopy .jp-landscape { max-width: none; width: 38mm; height: 21mm; border-width: 1mm; }
+  .jp-hardcopy .jp-note { grid-template-columns: 32mm minmax(0,1fr); padding: 4mm 0; gap: 5mm; break-inside: avoid; }
+  .jp-hardcopy .jp-prose { orphans: 3; widows: 3; }
+  .jp-hardcopy .jp-karez { margin: 0; padding: 2.5mm 0 0; gap: 3mm; }
+  .jp-hardcopy .jp-karez > svg { width: 15mm; }
+  .jp-hardcopy .jp-sources { break-inside: avoid; padding-top: 3mm; margin-top: 3mm; }
+  .jp-hardcopy .jp-citation { font-size: 8pt; }
+  .jp-hardcopy .jp-glossary-title { margin: 4mm 0 2mm; font-size: 24pt; }
+  .jp-hardcopy .jp-word-group { margin-top: 3.5mm; padding-top: 3mm; break-inside: avoid; }
+  .jp-hardcopy .jp-word-list { gap: 7mm; }
+  .jp-hardcopy .jp-word-illustrated { padding-left: 18mm; min-height: 12mm; }
+  .jp-hardcopy .jp-word-art { width: 15mm; }
+}
